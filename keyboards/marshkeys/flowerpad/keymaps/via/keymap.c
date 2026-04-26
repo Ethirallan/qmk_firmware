@@ -28,8 +28,33 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
    *   --------  --------
    */
   LAYOUT(
-               KC_MUTE,
-      KC_MPRV, KC_MPLY, KC_MNXT,
-          KC_VOLD,  KC_VOLU
+                  KC_MUTE,
+      KC_MPRV, LT(5, KC_MPLY), KC_MNXT,
+             KC_VOLD,  KC_VOLU
+  ),
+  LAYOUT(
+                KC_2,
+      KC_2, LT(5, KC_2), KC_2,
+           KC_2,  KC_2
+  ),
+  LAYOUT(
+                KC_3,
+      KC_3, LT(5, KC_3), KC_3,
+           KC_3,  KC_3
+  ),
+  LAYOUT(
+                KC_4,
+      KC_4, LT(5, KC_4), KC_4,
+           KC_4,  KC_4
+  ),
+  LAYOUT(
+                KC_5,
+      KC_5, LT(5, KC_5), KC_5,
+           KC_5,  KC_5
+  ),
+  LAYOUT(
+                DF(0),
+     DF(1), LT(5, KC_TRNS), DF(2),
+           DF(3),  DF(4)
   ),
 };
